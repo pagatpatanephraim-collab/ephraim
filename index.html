@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Camera World</h1>
+
+  <nav>
+
+<a href="#" onclick="goHome()">Home</a>
+
+<a href="#cameras" onclick="goCameras()">Cameras</a>
+
+<a href="#" onclick="goGallery()">Gallery</a>
+
+<a href="#contact" onclick="goContact()">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+    <h2>Capture Every Moment</h2>
+
+    <p>
+        Discover professional DSLR, Mirrorless,
+        and Instant Cameras.
+    </p>
+
+    <button onclick="showMessage()">
+        Explore Now
+    </button>
+
+</section>
+
+<section class="cards" id="cameras">
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500" alt="DSLR Camera">
+
+    <h3>DSLR Camera</h3>
+
+    <p>Perfect for professionals.</p>
+
+    <button onclick="showCamera('dslr')">Learn More</button>
+
+</div>
+
+    <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?w=500" alt="Mirrorless Camera">
+
+    <h3>Mirrorless Camera</h3>
+
+    <p>Compact with amazing quality.</p>
+
+    <button onclick="showCamera('mirrorless')">Learn More</button>
+
+</div>
+
+ <div class="card">
+
+    <img src="instant camera.jpg" alt="Instant Camera">
+
+    <h3>Instant Camera</h3>
+
+    <p>Print memories instantly.</p>
+
+    <button onclick="showCamera('instant')">Learn More</button>
+
+</div>
+
+</section>
+
+<section class="gallery" id="gallery">
+
+    <h2>Gallery</h2>
+
+    <p>Photography begins with the perfect camera.</p>
+
+</section>
+
+<section class="camera-info">
+
+    <h2>Camera Details</h2>
+
+    <img 	id="cameraImage"
+		src="https://via.placeholder.com/350x220?text=Choose+a+Camera"
+		alt="Camera">
+
+    <h3 id="cameraTitle">Choose a Camera</h3>
+
+    <p id="cameraDescription">
+        Click any Learn More button above.
+    </p>
+
+</section>
+
+<footer id="contact">
+
+<h3>Contact Us</h3>
+
+<p>Email: cameraworld@email.com</p>
+
+<p>Phone: +63 912 345 6789</p>
+
+<button onclick="sendEmail()">Email Us</button>
+
+<button onclick="callUs()">Call Us</button>
+
+<p>&copy; 2026 Camera World</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,248 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 70px;
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    color:#ff9800;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff9800;
+}
+
+/* HERO */
+
+.hero{
+    height:80vh;
+    background:url("https://images.unsplash.com/photo-1512790182412-b19e6d62bc39?w=1600") center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:60px;
+}
+
+.hero p{
+    margin:20px;
+    font-size:20px;
+}
+
+.hero button{
+    padding:15px 35px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:10px;
+    transition:.4s;
+}
+
+.hero button:hover{
+    background:white;
+    color:#111;
+    transform:scale(1.1);
+}
+
+/* CAMERA CARDS */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:70px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:#222;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.5s;
+    cursor:pointer;
+    box-shadow:0 0 15px rgba(0,0,0,.5);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card p{
+    margin:15px;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.05);
+    box-shadow:0 0 30px #ff9800;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+/* BUTTONS */
+
+.card button,
+footer button{
+    margin:15px;
+    padding:10px 20px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card button:hover,
+footer button:hover{
+    background:white;
+    color:#111;
+}
+
+/* CAMERA DETAILS */
+
+.camera-info{
+    text-align:center;
+    padding:70px 20px;
+    background:#181818;
+}
+
+.camera-info h2{
+    color:#ff9800;
+    margin-bottom:20px;
+}
+
+.camera-info img{
+    width:350px;
+    max-width:90%;
+    margin:20px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(255,152,0,.5);
+}
+
+.camera-info h3{
+    margin:15px;
+    font-size:28px;
+}
+
+.camera-info p{
+    width:70%;
+    margin:auto;
+    font-size:18px;
+    line-height:1.7;
+}
+
+/* GALLERY */
+
+.gallery{
+    text-align:center;
+    padding:80px 20px;
+    background:#1b1b1b;
+}
+
+.gallery h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.gallery p{
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+}
+
+footer h3{
+    color:#ff9800;
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:5px 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:20px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:10px;
+    }
+
+    .hero h2{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .cards{
+        padding:30px;
+    }
+
+    .camera-info p{
+        width:90%;
+    }
+
+    .camera-info img{
+        width:100%;
+        max-width:320px;
+    }
+}
